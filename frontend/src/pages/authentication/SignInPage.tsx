@@ -87,7 +87,7 @@ export default function SignInPage() {
               <label className={styles.rememberLabel}>
                 <input
                   type="checkbox"
-                  name="checkbox"
+                  name="rememberMe"
                   checked={form.rememberMe}
                   onChange={handleChange}
                 />
